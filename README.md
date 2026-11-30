@@ -2,6 +2,23 @@
 
 This repository is the official implementation of  EMNLP 2026 main conference paper, **Seer: Efficient KV Cache Management for LLM Acceleration via Mitigating Semantic Search Inefficiency**.
 
+## Citation
+
+If you find Seer useful in your research, please cite our paper.
+
+```bibtex
+@inproceedings{hu-etal-2026-seer,
+  title     = {{Seer}: Efficient {KV} Cache Management for {LLM} Acceleration via Mitigating Semantic Search Inefficiency},
+  author    = {Hu, Yiwei and Liu, Fangxin and Liang, Yue and Wang, Xuan and
+               Li, Cheng and Li, Gezi and Jiang, Li and Guan, Haibing},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2026},
+  pages     = {42117--42130},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2026.emnlp-main.1852/}
+}
+```
+
 ## Installation
 
 The code has been tested on NVIDIA A100 and A40 GPUs.
